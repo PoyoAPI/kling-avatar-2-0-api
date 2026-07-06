@@ -9,7 +9,7 @@ Focused server-side examples for building audio-driven talking avatar workflows 
 
 Kling Avatar 2.0 is useful for narration avatars, product explainers, multilingual creator tools, and audio-driven character videos from one image and one voice track.
 
-[Model Page](https://poyo.ai/models/kling-avatar-2-0) | [Docs](https://docs.poyo.ai/api-manual/video-series/kling-avatar-2-0) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/kling-avatar-2-0) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/video-series/kling-avatar-2-0) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
